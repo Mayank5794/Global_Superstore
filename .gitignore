@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+
+.env
+
+.vscode/
+
+.ipynb_checkpoints/
+
+Thumbs.db
+
+.DS_Store
